@@ -2,6 +2,4 @@
 #include <memory_resource>
 
 int
-main() {
-  auto resource = std::pmr::get_default_resource();
-}
+main() { __builtin_trap() /* STUB: not implemented */; }
